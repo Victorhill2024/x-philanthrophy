@@ -3,15 +3,21 @@
 The visual storyboards are on the design canvas (link in the README). This file is the
 written version for developers: what each scene shows, how it moves, and what it is for.
 
+> **v2 copy note.** The scene structure below still holds, but the words changed. Use
+> [07 — BrandScript and copy](07-brandscript-and-copy.md) for all copy, and the canvas for the
+> current layouts. In short: x.store says "Second hand. First class." and never says "donated";
+> S08 is now **About x.store** (quality and sourcing story). x.org is about builders, not clothes:
+> O02 is **The Plan** (three steps), O08 is **Be the reason someone builds**.
+
 ---
 
-## x.store: "Wear it forward"
+## x.store: "Second hand. First class."
 
 Black ground. The clothes are the heroes. Every screen has one job.
 
 | # | Scene | What you see | Motion / interaction | Job |
 |---|---|---|---|---|
-| S01 | **Curtain** | Pure black. One yellow tag swings in on a string, reading `X-0001 · WEAR IT FORWARD`. A mono counter: `2,481 PIECES · 1 OF 1 EACH` | Tag drops in with a pendulum swing (1.2s), then the screen wipes upward into the Aisle. Skippable; plays once per session | Set the mood in 2 seconds |
+| S01 | **Curtain** | Pure black. One yellow tag swings in on a string, reading `X-0001 · FIRST CLASS`. A mono counter: `2,481 PIECES · 1 OF 1 EACH` | Tag drops in with a pendulum swing (1.2s), then the screen wipes upward into the Aisle. Skippable; plays once per session | Set the mood in 2 seconds |
 | S02 | **The Aisle** (home) | A single chrome rail across the screen with garments on identical hangers, drifting slowly right-to-left. Behind them, ghosted giant type: `THE AISLE`. Top: minimal nav (`x.store` · Rails · Donate · Bag). Bottom: yellow ticker | Continuous drift; scroll or drag to speed up/scrub; hover pauses and lifts one piece. Mobile: vertical swipe, one garment per screen | Browsing as a feeling, not a grid |
 | S03 | **Lift** | One garment lifted, others dimmed to 30%. Its yellow tag swings forward: `X-0412 · ₦4,500 · M · Linen shirt`. Back of tag: `= 3 HRS OF AI PM TRAINING` | Hover/tap lifts (12px) and swings the tag; tap the tag to flip; tap the garment to open | Price + purpose in one glance |
 | S04 | **The Piece** (item page) | Full-height garment on black (left 60%). Right: giant mono price, `1 OF 1` badge, size/measurements, condition grade, **donor note** ("Wore this to my first interview — Amaka, Yaba"), **what it funds**, `ADD TO BAG` (yellow) | Image swaps front/back/detail on scroll. Add to bag starts a 10:00 hold timer | Remove doubt, tell the story, convert |

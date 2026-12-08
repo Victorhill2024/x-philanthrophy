@@ -25,3 +25,4 @@ Three pages: *Brand & System* (logo, colour/type, components, money loop),
 | 04 | [Design system](docs/04-design-system.md) | Black / white / Signal Yellow tokens, contrast rules, type, signature elements, motion, photo direction, voice |
 | 05 | [Storyboards (written)](docs/05-storyboards.md) | Scene-by-scene spec for both sites, for developers |
 | 06 | [Image brief](docs/06-image-brief.md) | What to shoot or source for each picture slot |
+| 07 | [BrandScript and copy (v2)](docs/07-brandscript-and-copy.md) | StoryBrand SB7 script, taglines, and the major copy for both sites. **Source of truth for words** |

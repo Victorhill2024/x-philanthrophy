@@ -5,17 +5,21 @@
 
 ## The one-liner
 
-**X turns donated clothes into paid tech careers.**
-People give clothes they no longer wear. x.store sells them cheaply and beautifully.
-The surplus pays for scholarships, mentors and *paid* internships in AI-era tech skills.
+**X builds the people who build the future.**
+x.org gives young Nigerians free tech training, real mentors and *paid* placements.
+x.store is the engine that funds it: the best-quality thrift at the lowest price (fashion today,
+other categories such as gadgets later). The store is how we pay for it, not what we are about.
+
+> v2 (after the first review): the positioning and copy were rewritten. The source of truth is
+> [07 — BrandScript and copy](07-brandscript-and-copy.md). Where this page disagrees, 07 wins.
 
 ## The tagline system
 
 | Surface | Line | Job |
 |---|---|---|
-| Master brand | **Second life for clothes. First chance for people.** | Explains the whole loop in one breath |
-| x.store | **Wear it forward.** | Makes buying feel like giving |
-| x.org | **Every X is a crossing.** | The X mark = two paths crossing: a garment's second life and a person's first break |
+| x.store | **Second hand. First class.** | Quality first. No "donated" on the storefront; impact shows only on the receipt and the About page |
+| x.org | **Build the builders.** | Youth-first. Hero: "We build the people who build the future." |
+| The X mark | Two paths crossing | Kept as the visual idea; no longer used as a written tagline |
 
 ## The loop (the flywheel)
 

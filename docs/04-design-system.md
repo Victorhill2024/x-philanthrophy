@@ -90,4 +90,20 @@ bleeding off the edge of the screen.
 ## Voice
 
 Short. Direct. Warm, never pitying. Talk about **people as talent, not as cases**.
-Say "scholar", "builder", "designer", never "beneficiary". Numbers over adjectives.
+Say "builder" (and "designer", "PM"), never "beneficiary" or "scholarship case". Numbers over adjectives.
+On x.store, sell quality ("hand-picked", "checked 12/12", "1 of 1"), never charity. On x.org,
+the store is only ever "the engine": "powered by x.store".
+
+## v2 additions: texture, glass, calmer headlines
+
+- **Film grain** over x.org screens: SVG `feTurbulence` noise, 12–18% opacity, `multiply` on light
+  grounds and `screen` (~10%) on black.
+- **Halftone dots**: `radial-gradient` dots on a 12px grid, faded out with a radial mask. Used behind
+  headlines and in corners, never under body text.
+- **Glass panels** (light): white at 60–72% with `backdrop-filter: blur(20px) saturate(140%)`, a 1px
+  white border and a soft shadow. Dark variant: #161616 at ~62%. Always place a yellow shape (sun or X)
+  behind the glass so the blur has something to bend. Give a solid fallback for
+  `prefers-reduced-transparency`.
+- **Headline caps**: Anton maxes out at ~92px on desktop x.org (120px only for single short lines).
+  Yellow highlight on a headline is a band (gradient from 16% to 80% of the line) so it never covers
+  the lines above or below. Big shapes never sit behind nav or body copy.
