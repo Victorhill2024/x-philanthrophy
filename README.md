@@ -28,3 +28,23 @@ Three pages: *Brand & System* (logo, colour/type, components, money loop),
 | 07 | [BrandScript and copy (v2)](docs/07-brandscript-and-copy.md) | StoryBrand SB7 script, taglines, and the major copy for both sites. **Source of truth for words** |
 | 08 | [Operator model (v3)](docs/08-operator-model.md) | Operator Partners fund and run locations; 25% → 30% of gross to x.org, split at payment; break-even maths; city choice; Operator Agreement |
 | 09 | [Website copy (draft, for approval)](docs/09-website-copy.md) | Every word on both preview sites, page by page. Nothing is built until it's approved |
+
+## The preview website
+
+A Next.js site at the repo root with both sites, linked together:
+
+| URL | Site |
+|---|---|
+| `/` | **x.org**: home, `/programmes`, `/apply`, `/partners` (incl. *Run x.store in your city*), `/donate`, `/ledger`, `/about` |
+| `/store` | **x.store**: home with the moving aisle, `/store/shop`, `/store/piece/[id]`, `/store/bag`, `/store/confirmed`, `/store/stores`, `/store/about` |
+
+Every page shows a *Concept preview · working name · not yet trading* bar. Forms and checkout
+are preview-only: nothing is sent, stored or charged. Figures are targets or examples. Search
+engines are told not to index it (`noindex`).
+
+**Run locally:** `npm install && npm run dev` → http://localhost:3000
+
+**Deploy (Vercel):** the repo is linked to Vercel, which detects Next.js automatically
+(`vercel.json` pins the framework, install and build commands). Every push to a branch gets
+its own preview URL; merging to the production branch (usually `main`) updates the main URL.
+Words come from `docs/09-website-copy.md`; piece data lives in `lib/pieces.ts`.
