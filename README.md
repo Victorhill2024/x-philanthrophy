@@ -44,7 +44,8 @@ engines are told not to index it (`noindex`).
 
 **Run locally:** `npm install && npm run dev` → http://localhost:3000
 
-**Deploy (Vercel):** the repo is linked to Vercel, which detects Next.js automatically
+**Deploy (Vercel):** this repo (`Victorhill2024/x-philanthrophy`) is the one linked to Vercel. The original
+`Philanthropy` repo uses git's SHA-256 format, which Vercel can't clone, so its history was converted here. The repo is linked to Vercel, which detects Next.js automatically
 (`vercel.json` pins the framework, install and build commands). Every push to a branch gets
 its own preview URL; merging to the production branch (usually `main`) updates the main URL.
 Words come from `docs/09-website-copy.md`; piece data lives in `lib/pieces.ts`.
