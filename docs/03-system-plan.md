@@ -8,6 +8,10 @@ model and where the levers are.
 
 ## 1. Organisation structure
 
+> **v3 update:** stores are now run by **Operator Partners**, who fund the location and send
+> **25–30% of gross sales** up to x.org. See [08 — The Operator Model](08-operator-model.md).
+> The structure below still describes X itself and the first store you run to learn the numbers.
+
 ### Start (1 store): one charity, two faces
 
 ```
@@ -121,6 +125,10 @@ from placement partners.
 | **Total X cost per scholar** | **≈ ₦380k–₦530k** |
 
 ### 3.4 The split: the recommended "Mission Sweep" formula
+
+> **Superseded for operator-run stores** by a flat **25% (first 6 months) → 30% of gross**, split
+> at payment. See [08](08-operator-model.md) §3–4. The sweep below still applies to any store X
+> runs itself.
 
 Replace "60–70% of revenue goes up" with this:
 
@@ -263,3 +271,4 @@ days-to-sell · % salvaged · revenue per sq m (when leased).
 5. Who teaches: in-house practitioners, or a partner training provider?
 6. Stipend amount and partner co-funding share.
 7. Trustees: who are the 3–5 founding trustees?
+8. Operator model (see 08): ramp length · who pays freight from the sorting hub · staff wage floor · territory exclusivity · first cities.

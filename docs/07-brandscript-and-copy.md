@@ -22,7 +22,9 @@ its "How we're funded" section, never in the hero.
 
 ## 2. x.store: the replacement for "Wear it forward"
 
-**Chosen: `SECOND HAND. FIRST CLASS.`** Four words. It owns *quality* and *thrift* at the
+> **v3:** replaced by **QUALITY, AT ITS CHEAPEST.** "Second hand" carries a stigma for professional buyers. See doc 09.
+
+**Previously chosen: `SECOND HAND. FIRST CLASS.`** Four words. It owns *quality* and *thrift* at the
 same time, it reads well big in Anton, and it kills the "okrika" assumption at first glance.
 
 Shortlist, in case you want to test alternatives:

@@ -27,6 +27,10 @@ headquarters runs the charity. That can work, but with a caveat:
 
 See `03-system-plan.md § Money` for the recommended formula.
 
+> **Decision (v3):** X keeps the upward flow but makes it workable. **Operator Partners** fund and run
+> the locations, so store costs sit with them, and they send **25–30% of gross** to x.org. See
+> [08 — The Operator Model](08-operator-model.md).
+
 ## Goodwill mechanics worth copying
 
 1. **Donation intake as a ritual.** Easy drop-off, a thank-you and a receipt. We add a

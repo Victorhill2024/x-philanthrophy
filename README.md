@@ -26,3 +26,5 @@ Three pages: *Brand & System* (logo, colour/type, components, money loop),
 | 05 | [Storyboards (written)](docs/05-storyboards.md) | Scene-by-scene spec for both sites, for developers |
 | 06 | [Image brief](docs/06-image-brief.md) | What to shoot or source for each picture slot |
 | 07 | [BrandScript and copy (v2)](docs/07-brandscript-and-copy.md) | StoryBrand SB7 script, taglines, and the major copy for both sites. **Source of truth for words** |
+| 08 | [Operator model (v3)](docs/08-operator-model.md) | Operator Partners fund and run locations; 25% → 30% of gross to x.org, split at payment; break-even maths; city choice; Operator Agreement |
+| 09 | [Website copy (draft, for approval)](docs/09-website-copy.md) | Every word on both preview sites, page by page. Nothing is built until it's approved |
